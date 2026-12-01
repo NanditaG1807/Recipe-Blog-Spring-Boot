@@ -109,9 +109,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 - Add recipe categories.
 - Improve the user interface.
 
-## 👩‍💻 Author
-
-**Nandita Goje**
+## 🤝 Connect with Me
 
 - GitHub: [@NanditaG1807](https://github.com/NanditaG1807)
 - Email: nanditagoje@gmail.com
